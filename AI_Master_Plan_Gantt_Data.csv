@@ -1,0 +1,47 @@
+Phase,Course Name,Estimated Hours,Status
+Phase 0: The Plumber & The Programmer,Introduction to Linux - LFS101x (Linux Foundation),60,Not Started
+Phase 0: The Plumber & The Programmer,The Bits and Bytes of Computer Networking (Google),34,Not Started
+Phase 0: The Plumber & The Programmer,Version Control with Git/GitHub (Meta),10,Not Started
+Phase 0: The Plumber & The Programmer,Python for Everybody Specialization (Univ. of Michigan),60,Not Started
+Phase 0: The Plumber & The Programmer,Data Structures and Algorithms Specialization (UC San Diego),120,Not Started
+Phase 1: The Primer & The Playground,Introduction to Artificial Intelligence (AI) - IBM,10,Not Started
+Phase 1: The Primer & The Playground,AI Fundamentals - Google,3,Not Started
+Phase 1: The Primer & The Playground,"Python for Data Science, AI & Development - IBM",10,Not Started
+Phase 1: The Primer & The Playground,Generative AI: Prompt Engineering Basics - IBM,9,Not Started
+Phase 1: The Primer & The Playground,Generative AI: Introduction and Applications - IBM,8,Not Started
+Phase 1: The Primer & The Playground,AI for Brainstorming and Planning - Google,8,Not Started
+Phase 1: The Primer & The Playground,AI for Research and Insights - Google,8,Not Started
+Phase 2: Data Handling & The Corporate Workflow,Solve Business Problems with AI and Machine Learning - CertNexus,10,Not Started
+Phase 2: Data Handling & The Corporate Workflow,Create and Lead an Ethical Data-Driven Organization - Google,10,Not Started
+Phase 2: Data Handling & The Corporate Workflow,Data Analysis with Python - IBM,6,Not Started
+Phase 2: Data Handling & The Corporate Workflow,Exploratory Data Analysis for Machine Learning - IBM,10,Not Started
+Phase 2: Data Handling & The Corporate Workflow,AI for Data Analysis - Google,8,Not Started
+Phase 3: Core Machine Learning,Follow a Machine Learning Workflow - CertNexus,10,Not Started
+Phase 3: Core Machine Learning,Machine Learning with Python - IBM,10,Not Started
+Phase 3: Core Machine Learning,"Build Regression, Classification, and Clustering Models - CertNexus",10,Not Started
+Phase 3: Core Machine Learning,Supervised Machine Learning: Regression - IBM,10,Not Started
+Phase 3: Core Machine Learning,Supervised Machine Learning: Classification - IBM,10,Not Started
+Phase 3: Core Machine Learning,"Build Decision Trees, SVMs, and Artificial Neural Networks - CertNexus",10,Not Started
+Phase 3: Core Machine Learning,Unsupervised Machine Learning - IBM,10,Not Started
+Phase 3: Core Machine Learning,Machine Learning Capstone - IBM,10,Not Started
+Phase 4: Deep Learning Architectures,Introduction to Deep Learning & Neural Networks with Keras - IBM,10,Not Started
+Phase 4: Deep Learning Architectures,Deep Learning with Keras and Tensorflow - IBM,10,Not Started
+Phase 4: Deep Learning Architectures,Introduction to Neural Networks and PyTorch - IBM,10,Not Started
+Phase 4: Deep Learning Architectures,Deep Learning with PyTorch - IBM,10,Not Started
+Phase 4: Deep Learning Architectures,Deep Learning and Reinforcement Learning - IBM,10,Not Started
+Phase 4: Deep Learning Architectures,AI Capstone Project with Deep Learning - IBM,10,Not Started
+Phase 5: Modern Generative AI Engineering,Generative AI and LLMs: Architecture and Data Preparation - IBM,10,Not Started
+Phase 5: Modern Generative AI Engineering,Gen AI Foundational Models for NLP & Language Understanding - IBM,10,Not Started
+Phase 5: Modern Generative AI Engineering,Generative AI Language Modeling with Transformers - IBM,9,Not Started
+Phase 5: Modern Generative AI Engineering,Generative AI Engineering and Fine-Tuning Transformers - IBM,8,Not Started
+Phase 5: Modern Generative AI Engineering,Generative AI Advance Fine-Tuning for LLMs - IBM,9,Not Started
+Phase 6: Deployment & Application Building,Fundamentals of AI Agents Using RAG and LangChain - IBM,10,Not Started
+Phase 6: Deployment & Application Building,Project: Generative AI Applications with RAG and LangChain - IBM,10,Not Started
+Phase 6: Deployment & Application Building,Building Generative AI-Powered Applications with Python - IBM,10,Not Started
+Phase 6: Deployment & Application Building,Developing AI Applications with Python and Flask - IBM,6,Not Started
+Phase 6: Deployment & Application Building,AI for App Building - Google,2,Not Started
+Phase 6: Deployment & Application Building,AI for Writing and Communicating - Google,8,Not Started
+Phase 6: Deployment & Application Building,AI for Content Creation - Google,2,Not Started
+"Phase 7: Enterprise Scaling, MLOps & Leadership",IBM DevOps and Software Engineering Professional Certificate,240,Not Started
+"Phase 7: Enterprise Scaling, MLOps & Leadership",MLOps | Machine Learning Operations Specialization (Duke University),100,Not Started
+"Phase 7: Enterprise Scaling, MLOps & Leadership",Google Project Management Professional Certificate,100,Not Started
